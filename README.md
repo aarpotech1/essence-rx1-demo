@@ -1,6 +1,6 @@
 # ESSENCE — MODEL RX1 — Public Demo
 
-**Minty Moe, by Richard Dale Medcoff Jr., AARPOTECH**
+**Minty Moe, by AARPOTECH**
 
 *"What it wants to be."*
 
@@ -30,12 +30,11 @@ drawn blueprint-style, with the title block.
 - The **full Minty Moe program is NOT FOR SALE.**
 - This **demo is up for use** under the **AARPOTECH
   Attribution License** (see `LICENSE`): use it, study it,
-  build on it — but the credit *"Minty Moe, by Richard Dale
-  Medcoff Jr., AARPOTECH"* rides on it and on everything
+  build on it — but the credit *"Minty Moe, by AARPOTECH"* rides on it and on everything
   built from it, permanently. Use without the credit ends
   the license.
 
 ---
-Inventor: Richard Dale Medcoff Jr., AARPOTECH (est. 2002),
+Inventor: AARPOTECH (est. 2002),
 Lansing, Michigan. Design first blueprinted 2016; RX1 build
 and this demo, December 21, 2026.

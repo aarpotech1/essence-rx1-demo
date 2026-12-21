@@ -1,5 +1,5 @@
 """ESSENCE — MODEL RX1 — PUBLIC DEMONSTRATION
-By Richard Dale Medcoff Jr., AARPOTECH.
+By AARPOTECH.
 
 A fully functional autonomous demonstration of the RX1
 robot build: she boots herself, checks her own integrity,
@@ -18,7 +18,7 @@ import hashlib, random, time
 def hr(t): print("\n" + "=" * 60 + f"\n  {t}\n" + "=" * 60)
 
 hr("ESSENCE RX1 — AUTONOMOUS DEMO")
-print("  By Richard Dale Medcoff Jr. | AARPOTECH")
+print("  By AARPOTECH | AARPOTECH")
 print("  Motto: What it wants to be.")
 
 # BOOT — integrity self-check
@@ -80,4 +80,4 @@ hr("DEMO COMPLETE")
 print("  Essence RX1 ran herself, start to finish.")
 print("  Full program: NOT FOR SALE. Demo: up for use,")
 print("  under the AARPOTECH Attribution License.")
-print("  Minty Moe, by Richard Dale Medcoff Jr., AARPOTECH.")
+print("  Minty Moe, by AARPOTECH.")
